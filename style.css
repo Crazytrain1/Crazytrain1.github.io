@@ -18,3 +18,6 @@ article.feature{grid-template-columns:1fr;background:var(--card);padding:1.25rem
 .btn:hover{background:var(--blue)}
 .btn:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
 @media(max-width:720px){article,.about{grid-template-columns:1fr;gap:1rem}}
+video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#000}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem;margin-bottom:3rem}
+.skills h3{font-size:1.2rem}
